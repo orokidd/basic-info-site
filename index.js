@@ -10,7 +10,7 @@ const server = http.createServer((req, res) => {
   else if (req.method === "GET" && req.url === "/about") {
     res.end(fs.readFileSync("about.html"));
   } 
-  else if (req.method === "GET" && req.url === "/contact") {
+  else if (req.method === "GET" && req.url === "/contact-me") {
     res.end(fs.readFileSync("contact.html"));
   } 
   else {
